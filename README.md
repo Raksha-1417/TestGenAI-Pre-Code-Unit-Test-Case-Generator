@@ -50,7 +50,7 @@ TestGenAI automates this process using AI to generate structured test cases in *
 ## System Design
 
 ### System Context Diagram
-![System Context](./images/context.png)
+Pre Code Unit Test Case Generator for Test Driven Development/images/context.png
 
 This diagram presents a high-level view of the system, showing how users interact with external services.
 ### System Architecture Diagram
