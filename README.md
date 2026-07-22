@@ -54,7 +54,7 @@ Pre Code Unit Test Case Generator for Test Driven Development/images/context.png
 
 This diagram presents a high-level view of the system, showing how users interact with external services.
 ### System Architecture Diagram
-![System Architecture](Pre Code Unit Test Case Generator for Test Driven Development/images/architecture.png)
+![System Architecture](./Pre Code Unit Test Case Generator for Test Driven Development/images/architecture.png)
 
 The system architecture illustrates the interaction between frontend, backend, AI engine, and database.
 
